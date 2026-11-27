@@ -1,0 +1,400 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fc;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Centering the content in the middle */
+.centered-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    max-width: 500px;
+    text-align: center;
+    border: 2px solid #007bff; /* Adding a border around the card */
+}
+
+h1 {
+    font-size: 2rem;
+    color: #007bff;
+    margin-bottom: 30px;
+}
+
+/* File Upload Button */
+.custom-file-upload {
+    border: 2px dashed #007bff;
+    padding: 12px 20px;
+    display: inline-block;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #007bff;
+    border-radius: 10px;
+    transition: background-color 0.3s, color 0.3s;
+    width: 90%;
+    margin-bottom: 20px;
+}
+
+.custom-file-upload:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+#file-upload {
+    display: none;
+}
+
+i.fas {
+    margin-right: 10px;
+}
+
+/* Submit Button */
+.btn {
+    padding: 12px 20px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.btn:hover {
+    background-color: #218838;
+}
+
+/* Result Section */
+.result-section {
+    margin-top: 30px;
+    border-top: 2px solid #007bff;
+    padding-top: 20px;
+}
+
+h2, h3 {
+    margin: 10px 0;
+    font-size: 1.3rem;
+    color: #333;
+}
+
+h2 {
+    color: #28a745;
+}
+
+img {
+    margin-top: 20px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #007bff;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .card {
+        padding: 30px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2, h3 {
+        font-size: 1.2rem;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+        padding: 10px 15px;
+    }
+    
+}
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fc;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Centering the content in the middle */
+.centered-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    max-width: 500px;
+    text-align: center;
+    border: 2px solid #007bff; /* Adding a border around the card */
+}
+
+h1 {
+    font-size: 2rem;
+    color: #007bff;
+    margin-bottom: 30px;
+}
+
+/* File Upload Button */
+.custom-file-upload {
+    border: 2px dashed #007bff;
+    padding: 12px 20px;
+    display: inline-block;
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #007bff;
+    border-radius: 10px;
+    transition: background-color 0.3s, color 0.3s;
+    width: 90%;
+    margin-bottom: 20px;
+}
+
+.custom-file-upload:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+#file-upload {
+    display: none;
+}
+
+i.fas {
+    margin-right: 10px;
+}
+
+/* Submit Button */
+.btn {
+    padding: 12px 20px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.btn:hover {
+    background-color: #218838;
+}
+
+/* Result Section */
+.result-section {
+    margin-top: 30px;
+    border-top: 2px solid #007bff;
+    padding-top: 20px;
+}
+
+h2, h3 {
+    margin: 10px 0;
+    font-size: 1.3rem;
+    color: #333;
+}
+
+h2 {
+    color: #28a745;
+}
+
+img {
+    margin-top: 20px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #007bff;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Meal Planner Styles */
+.meal-plan-container {
+    margin-top: 20px;
+}
+
+.meal-plan-container h2 {
+    font-size: 1.5rem;
+    color: #007bff;
+}
+
+.meal-plan-container p {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.meal-plan-container ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.meal-plan-container li {
+    background-color: #e9ecef;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+.meal-plan-container li:hover {
+    background-color: #d4d4d4; /* Slightly darker on hover */
+}
+
+/* Navigation Button */
+.navigation {
+    margin-top: 20px;
+}
+
+.meal-planner-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.meal-planner-btn:hover {
+    background-color: #0056b3;
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .card {
+        padding: 30px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2, h3 {
+        font-size: 1.2rem;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+        padding: 10px 15px;
+    }
+
+    .meal-planner-btn {
+        padding: 10px 15px;
+    }
+}
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 400px;
+    margin: 50px auto;
+    border: 2px solid #0073e6;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #0073e6;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    background-color: #28a745;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+input[type="submit"]:hover {
+    background-color: #218838;
+}
+
+a {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+    color: #0073e6;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.mpbtn {
+    padding: 12px 20px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 87%;
+}
+
+.mpbtn:hover {
+    background-color: #218838;
+}
